@@ -47,6 +47,9 @@ library
   import: defaults
   -- cabal-gild: discover src
   exposed-modules:
+    Day1
+    Day2
+
   build-depends: base
   hs-source-dirs: src
 
