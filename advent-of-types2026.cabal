@@ -1,0 +1,67 @@
+cabal-version: 3.14
+name: advent-of-types2026
+version: 0.1.0.0
+license: BSD-3-Clause
+license-file: LICENSE
+author: atree4728
+maintainer: atree.public@gmail.com
+build-type: Simple
+extra-doc-files: CHANGELOG.md
+
+common defaults
+  ghc-options:
+    -Wall
+    -Wcompat
+    -Wdefaulted-exception-context
+    -Widentities
+    -Winvalid-haddock
+    -Wmissing-export-lists
+    -Wmissing-deriving-strategies
+    -Woperator-whitespace
+    -Wpartial-fields
+    -Wredundant-constraints
+    -Wredundant-bang-patterns
+    -Wredundant-strictness-flags
+    -Wterm-variable-capture
+    -Wunused-packages
+    -fhide-source-paths
+
+  default-extensions:
+    BlockArguments
+    DerivingVia
+    DuplicateRecordFields
+    MultiWayIf
+    NoFieldSelectors
+    OrPatterns
+    OverloadedRecordDot
+    OverloadedStrings
+    RecordWildCards
+    StrictData
+    TemplateHaskell
+    TypeFamilies
+    ViewPatterns
+
+  default-language: GHC2024
+
+library
+  import: defaults
+  -- cabal-gild: discover src
+  exposed-modules:
+  build-depends: base
+  hs-source-dirs: src
+
+executable advent-of-types2026
+  import: defaults
+  main-is: Main.hs
+  build-depends:
+    base
+
+  hs-source-dirs: app
+
+test-suite advent-of-types2026-test
+  import: defaults
+  type: exitcode-stdio-1.0
+  hs-source-dirs: test
+  main-is: Main.hs
+  build-depends:
+    base
