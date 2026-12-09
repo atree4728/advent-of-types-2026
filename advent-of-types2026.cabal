@@ -53,8 +53,13 @@ library
     Day4
     Day5
     Day6
+    Day7
+    Day8
+    Day9
 
-  build-depends: base
+  build-depends:
+    base
+
   hs-source-dirs: src
 
 executable advent-of-types2026
